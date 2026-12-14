@@ -102,7 +102,7 @@ nav a:hover {
 }
 
 .products article {
-    flex: 1;
+    flex: 0 0 calc((100% - 40px) / 3);
     border: 1px solid #ddd;
     padding: 20px;
 }
@@ -130,4 +130,22 @@ footer {
     text-align: center;
     font-size: 14px;
     color: #666;
+}
+.shop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.shop-header h1 {
+    font-size: 28px;
+}
+
+#filter {
+    padding: 10px 15px;
+    border: 1px solid #bbb;
+    background-color: white;
+    font-size: 15px;
+    cursor: pointer;
 }
