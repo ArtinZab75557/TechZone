@@ -203,3 +203,25 @@ form button:hover {
     border-top: 1px solid #ddd;
     padding-top: 15px;
 }
+.slider-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.slider-controls button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.slider-controls button:hover {
+    background-color: white;
+    color: #123b91;
+}
